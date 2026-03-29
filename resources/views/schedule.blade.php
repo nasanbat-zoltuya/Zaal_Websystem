@@ -3,9 +3,9 @@
 @section('content')
 
 <!-- TITLE -->
-<h2 class="fw-bold">Hall Schedule</h2>
-<p class="text-muted mb-4">
-    View available time slots for all sports halls
+<h2 class="fw-bold text-white">Hall Schedule</h2>
+<p class="text-white mb-4">
+    Бүх спортын танхимуудын цагийн хуваарийг харах
 </p>
 
 <!-- FILTER -->

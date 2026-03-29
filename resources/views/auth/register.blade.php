@@ -6,10 +6,10 @@
 
     <!-- SWITCH -->
     <div class="d-flex justify-content-center mb-4">
-        <div class="bg-light rounded-pill p-1 d-flex">
+        
             <a href="/login" class="btn btn-light px-4">Login</a>
-            <a href="/register" class="btn btn-primary px-4">Register</a>
-        </div>
+            <a href="/register" class="btn btn-primary px-3">Register</a>
+       
     </div>
 
     <!-- CARD -->

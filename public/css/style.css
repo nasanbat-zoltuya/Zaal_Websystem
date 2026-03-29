@@ -1,13 +1,19 @@
-/* BODY */
-body {
-    background-color: #f3f6fb;
+/* BODY BACKGROUND */
+.home-bg {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('/images/japan_hall.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
 }
 
 /* CARD */
 .card {
     border-radius: 20px;
     border: none;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
 }
 
 /* INPUT */
@@ -25,12 +31,6 @@ body {
 
 .btn-primary:hover {
     background: #1e40af !important;
-}
-
-/* AUTH BOX */
-.auth-container {
-    max-width: 420px;
-    margin: auto;
 }
 
 /* FILTER ACTIVE */
@@ -58,26 +58,36 @@ body {
     border-radius: 8px;
     font-weight: 500;
 }
+
+/* TEXT */
 h5, h6 {
     font-weight: 600;
 }
 
+/* BADGE */
 .badge {
     border-radius: 8px;
     padding: 5px 10px;
 }
-.container {
-    max-width: 1200px;
+/* ===== ADMIN TABS ===== */
+
+/* DEFAULT */
+.nav-pills .nav-link {
+    background: white;
+    color: #374151;
+    border-radius: 10px;
+    margin-right: 8px;
+    transition: 0.2s;
 }
 
-.card {
-    margin-bottom: 20px;
+/* HOVER */
+.nav-pills .nav-link:hover {
+    background: #e0e7ff;
+    color: #2563eb;
 }
-/* HOME BACKGROUND */
-.home-bg {
-    background-image: url('/images/background_hall.webp');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
+
+/* ACTIVE */
+.nav-pills .nav-link.active {
+    background: #2563eb;
+    color: white;
 }

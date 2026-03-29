@@ -10,7 +10,7 @@
             <div class="card p-4 shadow-sm">
 
                 <h4 class="fw-bold mb-1">Book a Sports Hall</h4>
-                <p class="text-muted mb-4">Fill in the details below to reserve your hall</p>
+                <p class="text-muted mb-4">Танхимаа захиалахын тулд доорх мэдээллийг бөглөнө үү</p>
 
                 <form>
 
