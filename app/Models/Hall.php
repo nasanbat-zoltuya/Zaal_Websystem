@@ -1,0 +1,11 @@
+<?php
+// app/Models/Hall.php
+ 
+namespace App\Models;
+ 
+use Illuminate\Database\Eloquent\Model;
+ 
+class Hall extends Model
+{
+    protected $fillable = ['name', 'capacity', 'sport', 'price', 'status'];
+}
