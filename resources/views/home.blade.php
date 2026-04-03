@@ -74,7 +74,7 @@
 <!-- HALLS PREVIEW -->
 <div class="mt-5">
     <h4 class="section-title text-white mb-4">
-        <i class="bi bi-building me-2 text-warning"></i>Манай танхимууд
+        <i class="bi bi-building me-2 text-warning"></i>Манай заалнууд
     </h4>
     <div class="row g-3">
         <div class="col-md-4">
