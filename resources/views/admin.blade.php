@@ -65,7 +65,7 @@
             <div class="stat-card-icon" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9)">
                 <i class="bi bi-currency-dollar"></i>
             </div>
-            <div class="stat-card-num">${{ number_format($monthlyRevenue) }}</div>
+            <div class="stat-card-num">{{ number_format($monthlyRevenue) }}</div>
             <div class="stat-card-label">Энэ сарын орлого</div>
         </div>
     </div>
@@ -485,7 +485,7 @@
         <div class="d-flex justify-content-between align-items-center">
             <span class="text-white-50 small">Өнөөдрийн орлого</span>
             <span class="total-price" style="font-size:1.4rem">
-                ${{ number_format($todayBookings->where('status','confirmed')->sum('total_price')) }}
+                {{ number_format($todayBookings->where('status','confirmed')->sum('total_price')) }}
             </span>
         </div>
     </div>
